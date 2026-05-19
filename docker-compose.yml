@@ -14,9 +14,10 @@ services:
 
     environment:
       - PLATFORM_DATA_PATH=/platform
+      - HOST_PATH=${HOST_PATH}
 
     volumes:
-      - ${PLATFORM_DATA_PATH}:/platform
+      - ${HOST_PATH}:/platform
       - /var/run/docker.sock:/var/run/docker.sock
 
     ports:
