@@ -1,0 +1,30 @@
+version: "3.9"
+
+services:
+  zeus:
+    container_name: zeus
+    restart: unless-stopped
+
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+
+    # Future-ready: switch to image easily
+    # image: pratiktayde/zeus:latest
+
+    environment:
+      - PLATFORM_DATA_PATH=/platform
+
+    volumes:
+      - ${PLATFORM_DATA_PATH}:/platform
+      - /var/run/docker.sock:/var/run/docker.sock
+
+    ports:
+      - "8000:8000"
+
+    networks:
+      - zeus-net
+
+networks:
+  zeus-net:
+    driver: bridge

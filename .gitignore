@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Env
+.env
+
+# VSCode
+.vscode/
+
+# Docker
+.platform/
+zeus-data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python envs
+venv/
+.venv/
+
+# Logs
+*.log
+
+# Build/cache
+dist/
+build/

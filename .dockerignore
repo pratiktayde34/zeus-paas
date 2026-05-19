@@ -1,0 +1,26 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Env
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Docs & non-runtime stuff
+docs/
+
+# Frontend (not needed in backend image for now)
+frontend/
+
+# Local data (VERY IMPORTANT)
+mnt/
+platform/
